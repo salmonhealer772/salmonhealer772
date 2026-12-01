@@ -17,6 +17,8 @@ You describe the thing you need built &mdash; I deliver it. No menu, no product 
 - [instagram-mcp](https://github.com/salmonhealer772/instagram-mcp) — browser-session Instagram MCP in a pod
 - [playwright-mcp](https://github.com/salmonhealer772/playwright-mcp) — browser-control MCP
 - [sudo-fleet](https://github.com/salmonhealer772/sudo-fleet) — planner + engineer agent fleet on Kubernetes
+- [sudo-agent](https://github.com/salmonhealer772/sudo-agent) + [sudo-letta](https://github.com/salmonhealer772/sudo-letta) — containerized agent runtimes on Kubernetes
+- [hermes-b1](https://github.com/salmonhealer772/hermes-b1) — one-command containerized Hermes agents
 ---
 
 - &#127760; [aidancohen.com](https://aidancohen.com)
