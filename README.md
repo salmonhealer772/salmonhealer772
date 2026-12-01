@@ -1,4 +1,4 @@
-<img src="https://aidancohen.com/images/aidan.jpg" alt="Aidan Cohen" width="160" style="border-radius:50%">
+<img src="profile.jpg" alt="Aidan Cohen" width="160" style="border-radius:50%">
 
 # Aidan Cohen — I build things
 
